@@ -67,18 +67,29 @@
 
 **AV1.** Para la AV1, la elaboración del informe se centró en desarrollar los contenidos establecidos en la rúbrica, incluyendo la presentación de la startup y del producto, el proceso Lean UX, el análisis de competidores, las entrevistas, el Needfinding y la especificación de requisitos mediante User Stories, Impact Map y Product Backlog. Todos los integrantes participaron en la elaboración y revisión del informe, coordinándose mediante reuniones presenciales y reuniones virtuales por Discord, además del uso de GitHub para gestionar y consolidar los avances realizados.
 
+<div style="page-break-after: always;"></div>
+
 ![Project Report Collaboration Insights TB1](./assets/images/shared/report_av1.png)
 
 **TB1.** Para TB1, el equipo distribuyó el trabajo de las cinco iteraciones ADD: estructura global del sistema; envíos y operaciones de almacén; planificación inteligente y asignación de recursos; ejecución de viajes, seguimiento y entrega; y facturación, historial y análisis operacional. Los integrantes coordinaron la definición de responsabilidades, contratos, vistas arquitectónicas y decisiones de diseño, revisando su relación con las historias de usuario y los atributos de calidad. Asimismo, se desarrolló el Sprint 1, que presentó el avance inicial del backend con C# y ASP.NET Core y del frontend móvil con Kotlin y Jetpack Compose. Esta entrega incluyó la organización de los proyectos, el desarrollo de los primeros componentes y pantallas y la documentación de sus avances. GitHub permitió consolidar el código y el informe, mientras que los tableros de trabajo y las reuniones del equipo facilitaron la distribución y revisión de las tareas.
 
-![Project Report Collaboration Insights AV1](./assets/images/shared/report_av2.png)
+<div style="page-break-after: always;"></div>
+
+![Colaboración del equipo en el Sprint 3 — TB2](assets/images/chapter5/sprint3-team-collaboration.png)
 
 **AV2.** Para la AV2, el equipo concentró su trabajo en el Sprint 2, dando continuidad al avance presentado en TB1. Se ampliaron y mejoraron las funcionalidades del backend y de la aplicación móvil, avanzando en el consumo de las API, la navegación, la gestión del estado y las validaciones. También se revisaron las pruebas unitarias y de integración del backend, las pruebas instrumentadas de la app y los escenarios de aceptación documentados. La coordinación entre los integrantes permitió resolver observaciones, consolidar los cambios y mantener actualizados el informe y el Product Backlog. Al cierre de este avance, el backend y la app se encontraban cerca de su finalización, con las funcionalidades restantes distribuidas entre los Sprints 3, 4 y 5. Se mantuvo el uso de GitHub, los tableros de trabajo y las reuniones de coordinación para integrar y revisar los aportes del equipo.
 
 <div style="page-break-after: always;"></div>
 
+![Colaboración del equipo en el Sprint 4 — TB2](assets/images/chapter5/sprint4-team-collaboration.png)
+
+**TB2.** En los sprints 3 y 4, el equipo integró los flujos de entrega, historial de viajes e incidencias en la aplicación Android y comprobó desde el emulador la conexión con el backend desplegado. Para la entrega final, distribuyó la versión Android por invitación mediante Firebase App Distribution y publicó la landing page de TrackTruck. También documentó los escenarios de facturación, pagos e historial consolidado. La validación de estas cuatro historias en la versión distribuida quedó pendiente.
+
+<div style="page-break-after: always;"></div>
+
 ## Contenido
 
+- [Project Report Collaboration Insights](#project-report-collaboration-insights)
 - [Student Outcome](#student-outcome)
 - [Capítulo I: Introducción](#capítulo-i-introducción)
     - [1.1. Startup Profile](#11-startup-profile)
@@ -191,7 +202,7 @@
             - [5.2.3.1. Backend — .NET y C#](#5231-backend--net-y-c)
             - [5.2.3.2. Mobile Application — Kotlin y Jetpack Compose](#5232-mobile-application--kotlin-y-jetpack-compose)
             - [5.2.3.3. Landing Page — HTML, CSS y JavaScript](#5233-landing-page--html-css-y-javascript)
-            - [5.2.3.4. Tests, contratos y revisión](#5234-tests-contratos-y-revisión)
+            - [5.2.3.4. Tests, Contracts & Code Review](#5234-tests-contracts--code-review)
         - [5.2.4. Software Deployment Configuration](#524-software-deployment-configuration)
     - [5.3. MicroServices Implementation](#53-microservices-implementation)
         - [5.3.1. Sprint 1](#531-sprint-1)
@@ -221,10 +232,24 @@
             - [5.3.3.6. Software Deployment Evidence for Sprint Review](#5336-software-deployment-evidence-for-sprint-review)
             - [5.3.3.7. Team Collaboration Insights During Sprint](#5337-team-collaboration-insights-during-sprint)
             - [5.3.3.8. Kanban Board](#5338-kanban-board)
+        - [5.3.4. Sprint 4](#534-sprint-4)
+            - [5.3.4.1. Sprint Backlog 4](#5341-sprint-backlog-4)
+            - [5.3.4.2. Development Evidence for Sprint Review](#5342-development-evidence-for-sprint-review)
+            - [5.3.4.3. Testing Suite Evidence for Sprint Review](#5343-testing-suite-evidence-for-sprint-review)
+            - [5.3.4.4. Execution Evidence for Sprint Review](#5344-execution-evidence-for-sprint-review)
+            - [5.3.4.5. Microservices Documentation Evidence for Sprint Review](#5345-microservices-documentation-evidence-for-sprint-review)
+            - [5.3.4.6. Software Deployment Evidence for Sprint Review](#5346-software-deployment-evidence-for-sprint-review)
+            - [5.3.4.7. Team Collaboration Insights During Sprint](#5347-team-collaboration-insights-during-sprint)
+            - [5.3.4.8. Kanban Board](#5348-kanban-board)
 - [Conclusiones](#conclusiones)
 - [Referencias Bibliográficas](#referencias-bibliográficas)
 - [Anexos](#anexos)
+    - [Anexo A. Herramientas y artefactos del proyecto](#anexo-a-herramientas-y-artefactos-del-proyecto)
+    - [Anexo B. Trazabilidad de contextos](#anexo-b-trazabilidad-de-contextos)
+    - [Anexo C. Estado del avance y continuidad del proyecto](#anexo-c-estado-del-avance-y-continuidad-del-proyecto)
+    - [Anexo D. Guía de figuras de arquitectura](#anexo-d-guía-de-figuras-de-arquitectura)
 - [Links](#links)
+
 
 <div style="page-break-after: always;"></div>
 
