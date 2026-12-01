@@ -201,8 +201,26 @@
             - [5.3.1.4. Execution Evidence for Sprint Review](#5314-execution-evidence-for-sprint-review)
             - [5.3.1.5. Microservices Documentation Evidence for Sprint Review](#5315-microservices-documentation-evidence-for-sprint-review)
             - [5.3.1.6. Software Deployment Evidence for Sprint Review](#5316-software-deployment-evidence-for-sprint-review)
-            - [5.3.1.7. Team Collaboration Insights during Sprint](#5317-team-collaboration-insights-during-sprint)
+            - [5.3.1.7. Team Collaboration Insights During Sprint](#5317-team-collaboration-insights-during-sprint)
             - [5.3.1.8. Kanban Board](#5318-kanban-board)
+        - [5.3.2. Sprint 2](#532-sprint-2)
+            - [5.3.2.1. Sprint Backlog 2](#5321-sprint-backlog-2)
+            - [5.3.2.2. Development Evidence for Sprint Review](#5322-development-evidence-for-sprint-review)
+            - [5.3.2.3. Testing Suite Evidence for Sprint Review](#5323-testing-suite-evidence-for-sprint-review)
+            - [5.3.2.4. Execution Evidence for Sprint Review](#5324-execution-evidence-for-sprint-review)
+            - [5.3.2.5. Microservices Documentation Evidence for Sprint Review](#5325-microservices-documentation-evidence-for-sprint-review)
+            - [5.3.2.6. Software Deployment Evidence for Sprint Review](#5326-software-deployment-evidence-for-sprint-review)
+            - [5.3.2.7. Team Collaboration Insights During Sprint](#5327-team-collaboration-insights-during-sprint)
+            - [5.3.2.8. Kanban Board](#5328-kanban-board)
+        - [5.3.3. Sprint 3](#533-sprint-3)
+            - [5.3.3.1. Sprint Backlog 3](#5331-sprint-backlog-3)
+            - [5.3.3.2. Development Evidence for Sprint Review](#5332-development-evidence-for-sprint-review)
+            - [5.3.3.3. Testing Suite Evidence for Sprint Review](#5333-testing-suite-evidence-for-sprint-review)
+            - [5.3.3.4. Execution Evidence for Sprint Review](#5334-execution-evidence-for-sprint-review)
+            - [5.3.3.5. Microservices Documentation Evidence for Sprint Review](#5335-microservices-documentation-evidence-for-sprint-review)
+            - [5.3.3.6. Software Deployment Evidence for Sprint Review](#5336-software-deployment-evidence-for-sprint-review)
+            - [5.3.3.7. Team Collaboration Insights During Sprint](#5337-team-collaboration-insights-during-sprint)
+            - [5.3.3.8. Kanban Board](#5338-kanban-board)
 - [Conclusiones](#conclusiones)
 - [Referencias Bibliográficas](#referencias-bibliográficas)
 - [Anexos](#anexos)
@@ -2996,7 +3014,10 @@ Las iteraciones ADD del Capítulo IV establecen las decisiones arquitectónicas,
 <div style="page-break-after: always;"></div>
 
 ### 5.3.1. Sprint 1
-****Sprint Goal propuesto:**** construir un flujo operacional mínimo protegido que permita acceder a la app, consultar recursos, seleccionar y aprobar un plan válido, registrar e iniciar un viaje, consultar una ubicación y registrar una incidencia, con servicios C# ejecutables y pruebas del incremento.
+
+**Sprint Goal**
+
+El objetivo propuesto fue construir un flujo operativo mínimo con acceso protegido y respaldarlo con servicios ejecutables en C# y pruebas del incremento. El flujo previsto abarca el acceso a la aplicación, la consulta de recursos, la selección y aprobación de un plan válido, el registro e inicio de un viaje, la consulta de una ubicación y el registro de una incidencia.
 
 <div style="page-break-after: always;"></div>
 
@@ -3004,7 +3025,7 @@ Las iteraciones ADD del Capítulo IV establecen las decisiones arquitectónicas,
 
 El Sprint Backlog 1 reúne el trabajo de arquitectura, backend C#, aplicación Android y pruebas del primer incremento de TrackTruck. Los estados reflejan los artefactos existentes en el informe y en los repositorios del proyecto. Las horas corresponden a estimaciones de planificación y se conservan separadas de las horas efectivamente trabajadas.
 
-| **ID** | **Historias/driver** | **Tarea del incremento** | **Estimación inicial** | **Evidencia disponible** | **Estado del incremento** |
+| ID | Historias o drivers | Tarea del incremento | Estimación inicial | Evidencia disponible | Estado del incremento |
 | --- | --- | --- | --- | --- | --- |
 | SB01 | ADB01–ADB09 | Documentar la arquitectura, las responsabilidades y los contratos previstos para el backend C# y la app móvil. | 6 h | Capítulo IV: bounded contexts, iteraciones ADD, interfaces y decisiones de diseño. | Documentado. |
 | SB02 | CON01, CON03 | Configurar la solución ASP.NET Core, la inyección de dependencias y los proyectos de pruebas. | 6 h | `TrackTruck.Platform.API.sln`, `Program.cs` y proyectos `TrackTruck.UnitTests` y `TrackTruck.IntegrationTests`. | Implementado. |
@@ -3027,17 +3048,15 @@ La selección básica de recursos de SB05 corresponde a las validaciones existen
 
 **Repositorios del incremento:** [Backend C#](https://github.com/1ASI0657-2620-15987-G4/tracktruck-platform) y [aplicación Android](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile).
 
+**Tablero de planificación**
 
-![Sprint Backlog 1 — first](assets/images/chapter5/sprint1-backlog-kanban.png)
+[TrackTruck — Sprint Backlog 1](https://trello.com/invite/b/6ae0a29f22ab3c2547e7db57/ATTI24f79af3e643afcc3b63eb4777bda328D4CF5C11/tracktruck-sprint-backlog-1)
 
+![Vista inicial del Sprint Backlog 1](assets/images/chapter5/sprint1-backlog-kanban.png)
 
-![Sprint Backlog 1 — last](assets/images/chapter5/sprint1-backlog-kanban-2.png)
-
-
-**Enlace de planificación/Sprint Backlog:** [TrackTruck — Sprint Backlog 1](https://trello.com/invite/b/6ae0a29f22ab3c2547e7db57/ATTI24f79af3e643afcc3b63eb4777bda328D4CF5C11/tracktruck-sprint-backlog-1)
+![Vista final del Sprint Backlog 1](assets/images/chapter5/sprint1-backlog-kanban-2.png)
 
 <div style="page-break-after: always;"></div>
-
 
 #### 5.3.1.2. Development Evidence for Sprint Review
 
@@ -3046,7 +3065,7 @@ Durante el Sprint 1 de TrackTruck se contempla el desarrollo de los componentes 
 La implementación sigue los bounded contexts definidos en el Capítulo IV, manteniendo separadas las responsabilidades del dominio, los casos de uso y la infraestructura.
 
 | Componente | Desarrollo considerado |
-|---|---|
+| --- | --- |
 | Identity & Access | Autenticación y control de acceso. |
 | Fleet Management | Gestión de conductores y vehículos. |
 | Trip Execution | Registro y administración de viajes. |
@@ -3062,12 +3081,11 @@ El avance de cada componente se verificará mediante los repositorios GitHub, la
 
 <div style="page-break-after: always;"></div>
 
-
 #### 5.3.1.3. Testing Suite Evidence for Sprint Review
 
 La evidencia de pruebas del Sprint 1 reúne las suites implementadas en el backend C# y la aplicación Android, junto con los escenarios de aceptación documentados en Gherkin. Su organización sigue los cuatro apartados de 5.1.1: Core Entities Unit Tests, Core Integration Tests, Core Behavior-Driven Development y Core System Tests.
 
-| **Suite** | **Pruebas y alcance comprobados en el código** | **Evidencia** | **Estado** |
+| Suite | Pruebas y alcance comprobados en el código | Evidencia | Estado |
 | --- | --- | --- | --- |
 | **Core Entities Unit Tests** | Pruebas con xUnit para usuarios, clientes, empresarios, conductores, vehículos, viajes, viajes en curso, gastos, alertas y auditoría. Incluyen validaciones y comportamientos de los componentes correspondientes. | Diez archivos en `TrackTruck.UnitTests`; capturas de Alert, Expense, Ongoing Trip y User en 5.1.1.1. | Suite implementada y documentada. |
 | **Core Integration Tests** | Pruebas de repositorios, Entity Framework Core y unidad de trabajo: creación, consulta, actualización y tratamiento de registros inexistentes. El entorno de pruebas utiliza SQLite en memoria. | Diez archivos de integración y `IntegrationTestBase.cs` en `TrackTruck.IntegrationTests`; casos y capturas en 5.1.1.2. | Suite implementada y documentada. |
@@ -3076,7 +3094,7 @@ La evidencia de pruebas del Sprint 1 reúne las suites implementadas en el backe
 
 **Ejemplos de pruebas implementadas**
 
-| **Componente** | **Prueba** | **Comportamiento verificado por el caso** |
+| Componente | Prueba | Comportamiento verificado por el caso |
 | --- | --- | --- |
 | Viajes | `CreateTrip_WithValidData_ShouldSucceed` | Persistencia y recuperación de un viaje con datos válidos. |
 | Viajes | `GetTripById_WithInvalidId_ShouldReturnNull` | Tratamiento de la consulta de un identificador inexistente. |
@@ -3095,7 +3113,6 @@ Los nombres de algunos archivos Android conservan la numeración original de sus
 
 **Versiones de código revisadas:** backend [`e744f38`](https://github.com/1ASI0657-2620-15987-G4/tracktruck-platform/commit/e744f383acb5909d78f34203f1cfbc84e65cfb9f) y móvil [`52cc78d`](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile/commit/52cc78da51d184a6032655a85928ef81decb9348).
 
-
 La tabla resume las suites existentes y su alcance. Las cantidades de archivos identifican el código disponible y no representan totales de pruebas aprobadas o fallidas.
 
 ![Testing Suite Evidence](assets/images/chapter5/sprint1-testing-evidence.png)
@@ -3106,30 +3123,27 @@ La tabla resume las suites existentes y su alcance. Las cantidades de archivos i
 
 Se demostrará el flujo del incremento desde la app móvil hasta el backend C# y sus datos persistidos.
 
+| Paso de demostración | Evidencia a capturar |
+| --- | --- |
+| Acceder con usuario autorizado | Pantalla de acceso y resultado de autenticación del entorno. |
+| Consultar conductor y vehículo | Datos de prueba de la organización y fuente consultada. |
+| Seleccionar y aprobar plan válido | Resultado de elegibilidad, reserva y aprobación. |
+| Registrar e iniciar viaje | TripId, estado y fechas devueltos por la API. |
+| Enviar o recibir una ubicación | Origen real o simulado, reportId, recordedAt y ubicación consultada. |
+| Registrar incidencia | Formulario móvil y registro retornado por la API. |
+| Finalizar el recorrido | Estado COMPLETED y persistencia; entrega diferenciada según alcance. |
+| Ensayar un rechazo | Ejemplo de permiso insuficiente, estado inválido o reserva incompatible. |
 
-| Paso de demostración              | Evidencia a capturar                                                     |
-| --------------------------------- | ------------------------------------------------------------------------ |
-| Acceder con usuario autorizado    | Pantalla de acceso y resultado de autenticación del entorno.             |
-| Consultar conductor y vehículo    | Datos de prueba de la organización y fuente consultada.                  |
-| Seleccionar y aprobar plan válido | Resultado de elegibilidad, reserva y aprobación.                         |
-| Registrar e iniciar viaje         | TripId, estado y fechas devueltos por la API.                            |
-| Enviar o recibir una ubicación    | Origen real o simulado, reportId, recordedAt y ubicación consultada.     |
-| Registrar incidencia              | Formulario móvil y registro retornado por la API.                        |
-| Finalizar el recorrido            | Estado COMPLETED y persistencia; entrega diferenciada según alcance.     |
-| Ensayar un rechazo                | Ejemplo de permiso insuficiente, estado inválido o reserva incompatible. |
-
-
-![Execution Evidence ](assets/images/chapter5/sprint1-execution-evidence.png)
+![Evidencia de ejecución del Sprint 1](assets/images/chapter5/sprint1-execution-evidence.png)
 
 <div style="page-break-after: always;"></div>
-
 
 #### 5.3.1.5. Microservices Documentation Evidence for Sprint Review
 
 La arquitectura de TrackTruck organiza sus funcionalidades mediante bounded contexts con responsabilidades definidas. Durante el Sprint 1 se consideran los servicios necesarios para gestionar usuarios, flotas, viajes, seguimiento e incidencias.
 
 | Microservicio propuesto | Responsabilidad |
-|---|---|
+| --- | --- |
 | IdentityService | Autenticación, usuarios y permisos. |
 | FleetService | Administración de conductores y vehículos. |
 | DispatchPlanningService | Planificación y asignación de recursos. |
@@ -3145,14 +3159,13 @@ Los servicios implementados se distinguirán de aquellos que permanecen como par
 
 <div style="page-break-after: always;"></div>
 
-
 #### 5.3.1.6. Software Deployment Evidence for Sprint Review
 
 Durante el Sprint 1, el equipo reporta un avance de implementación cercano al **70 % tanto en el backend como en el frontend móvil de TrackTruck**. El incremento cuenta con código integrado en las ramas `main`, configuración del backend para su ejecución mediante Docker y configuración de la aplicación Android para consumir la API del entorno de revisión.
 
 La evidencia disponible comprende los archivos de configuración, las revisiones integradas y una captura del servicio MySQL. Esta sección registra esos elementos y distingue la preparación del entorno de los resultados de ejecución que deben presentarse durante el Sprint Review.
 
-| **Campo** | **Evidencia y estado del incremento** |
+| Campo | Evidencia y estado del incremento |
 | --- | --- |
 | Avance del incremento | Backend y frontend móvil con un avance aproximado del 70 %, según la estimación del equipo. Este porcentaje corresponde al desarrollo funcional y no representa cobertura de pruebas ni disponibilidad del servicio. |
 | Ambiente y proveedor/host | Configuración orientada a Railway, con backend ASP.NET Core 8 en contenedor Linux y persistencia MySQL. Se dispone de un [Dockerfile en la raíz](https://github.com/1ASI0657-2620-15987-G4/tracktruck-platform/blob/e744f383acb5909d78f34203f1cfbc84e65cfb9f/Dockerfile) y de [configuración de Railway](https://github.com/1ASI0657-2620-15987-G4/tracktruck-platform/blob/e744f383acb5909d78f34203f1cfbc84e65cfb9f/TrackTruck.Platform.API/railway.toml). |
@@ -3172,16 +3185,15 @@ La evidencia disponible comprende los archivos de configuración, las revisiones
 
 El avance cercano al 70 % describe el estado de implementación reportado por el equipo. Para completar la evidencia operativa del Sprint Review se incorporarán la URL del entorno activo, la respuesta de `/health`, los logs de arranque y la demostración del APK conectado al backend.
 
-
 <div style="page-break-after: always;"></div>
 
-#### 5.3.1.7. Team Collaboration Insights during Sprint
+#### 5.3.1.7. Team Collaboration Insights During Sprint
 
-La siguiente matriz propone una distribución de responsabilidades para los cinco integrantes del equipo, vinculada con las 16 tareas del Sprint Backlog 1. Alexander concentra cuatro tareas y 30 horas estimadas; Anhelo, tres tareas y 28 horas; Jean, Sebastián y Aldair, tres tareas y 26 horas cada uno. El total es de 136 horas inicialmente estimadas, sujetas a revisión según la capacidad del equipo; no representan horas ejecutadas ni porcentajes de avance.
+La siguiente matriz propone una distribución de responsabilidades para los cinco integrantes del equipo, vinculada con las 16 tareas del Sprint Backlog 1. La propuesta asigna a Alexander cuatro tareas con un total de 30 horas estimadas y a Anhelo tres tareas con un total de 28 horas. Jean, Sebastián y Aldair tienen asignadas tres tareas y 26 horas cada uno. El total es de 136 horas inicialmente estimadas, sujetas a revisión según la capacidad del equipo. El tiempo efectivamente trabajado y el porcentaje de avance quedan fuera de esta estimación.
 
 Los enlaces permiten consultar cambios reales de los repositorios y distinguen los aportes registrados de las responsabilidades propuestas. La inclusión de un enlace en una fila no reasigna su autoría al integrante ni acredita que haya ejecutado o revisado ese trabajo.
 
-| **Integrante** | **Aporte del Sprint** | **PR/commit o tarjeta** | **Revisión y evidencia** |
+| Integrante | Aporte del Sprint | PR/commit o tarjeta | Revisión y evidencia |
 | --- | --- | --- | --- |
 | Jean Franck Loa Rojas (@JeanLoa) | Responsabilidad propuesta: cuentas y control de acceso, pruebas del backend y preparación del entorno de revisión. **26 h estimadas.** | **SB03, SB12, SB15.** [Adaptación del backend (cb9c336)](https://github.com/1ASI0657-2620-15987-G4/tracktruck-platform/commit/cb9c33618fb03d8fc051aab1662953286753d87d); [Adaptación de la app (8c75add)](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile/commit/8c75add6da8de9cd8181f417a2f84cd8ae49a7a6); [Integración del backend en main (e744f38)](https://github.com/1ASI0657-2620-15987-G4/tracktruck-platform/commit/e744f383acb5909d78f34203f1cfbc84e65cfb9f); [Integración de la app en main (52cc78d)](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile/commit/52cc78da51d184a6032655a85928ef81decb9348). | Aporte registrado: adaptación de los proyectos backend y móvil a TrackTruck e integración de las ramas de entrega. Los commits acreditan cambios e integraciones; los resultados de compilación, pruebas y despliegue deben documentarse por separado. |
 | Anhelo Rodrigo Rocca Leon (@RoccaA4) | Responsabilidad propuesta: gestión de flota, aprobación y reserva de recursos, y ciclo de vida de los viajes. **28 h estimadas.** | **SB04, SB06, SB07.** Referencia del proyecto sobre el que se propone trabajar: [Integración del backend en main (e744f38)](https://github.com/1ASI0657-2620-15987-G4/tracktruck-platform/commit/e744f383acb5909d78f34203f1cfbc84e65cfb9f). | No se identificaron commits asociados a @RoccaA4 en las tres ramas consultadas. Esta asignación requiere validación del equipo y evidencia propia de implementación o revisión. |
@@ -3193,37 +3205,36 @@ El backend y la aplicación móvil incorporan una base de código previa mediant
 
 Para cerrar la colaboración del Sprint, el equipo deberá validar esta distribución y registrar las evidencias del trabajo efectivamente realizado. La presencia de pruebas en el código, de un commit o de una integración no demuestra por sí sola que las pruebas hayan sido ejecutadas o que exista una revisión aprobada. Como no se proporcionó un intervalo de fechas del Sprint 1, los historiales consultados también incluyen antecedentes anteriores a ese incremento.
 
-
 <div style="page-break-after: always;"></div>
 
 #### 5.3.1.8. Kanban Board
+
 El tablero del Sprint representará tareas de backend C#, app móvil, pruebas, integración, documentación y despliegue. El tablero de una iteración ADD conserva tareas de diseño y revisión; sus tarjetas se vincularán cuando exista una dependencia entre ambos trabajos.
 
+| Columna | Criterio de entrada/salida |
+| --- | --- |
+| Por hacer | Tarea acordada y todavía no iniciada. |
+| En proceso | Responsable trabajando en el resultado. |
+| En revisión | Código o artefacto listo para revisar y comprobar. |
+| Terminado | Resultado revisado y evidencia que cumple la Definition of Done. |
 
-| Columna     | Criterio de entrada/salida                                       |
-| ----------- | ---------------------------------------------------------------- |
-| Por hacer   | Tarea acordada y todavía no iniciada.                            |
-| En proceso  | Responsable trabajando en el resultado.                          |
-| En revisión | Código o artefacto listo para revisar y comprobar.               |
-| Terminado   | Resultado revisado y evidencia que cumple la Definition of Done. |
+**Tablero Kanban**
 
-
-**Sprint 1 Kanban Board:** [TrackTruck — Sprint 1 Kanban](https://trello.com/invite/b/6ac872b881eb3c6497f3555a/ATTIc0666f9e02553987528127d82e89c2cd65903E70/tracktruck-sprint-1-kanban)
+[TrackTruck — Sprint 1 Kanban](https://trello.com/invite/b/6ac872b881eb3c6497f3555a/ATTIc0666f9e02553987528127d82e89c2cd65903E70/tracktruck-sprint-1-kanban)
 
 ![Sprint 1 Kanban](assets/images/chapter5/sprint1-kanban-board.png)
 
-
 <div style="page-break-after: always;"></div>
-
-
 
 ### 5.3.2. Sprint 2
 
-**Sprint Goal:** completar el registro de clientes, la gestión de envíos y las operaciones de recepción y preparación de carga, hasta dejar los envíos disponibles para planificación.
+**Sprint Goal**
+
+Completar el registro de clientes, la gestión de envíos y las operaciones de recepción y preparación de carga para que los envíos queden disponibles para la planificación.
 
 El Sprint 2 desarrolló las historias **US53–US57**, tomando como base la Iteración 2 y reutilizando la autenticación, el backend C# y la aplicación Android del Sprint 1.
 
-El flujo siguió este orden: **cliente, envío, recepción, preparación y disponibilidad para Dispatch**. Warehouse publicó `CargoPrepared`; Shipment validó el cambio de estado y publicó `ShipmentReadyForDispatch`.
+El flujo comenzó con el registro del cliente y la creación del envío. Tras la recepción y preparación de la carga, Warehouse publicó `CargoPrepared`. Shipment validó el cambio de estado y publicó `ShipmentReadyForDispatch` para informar a Dispatch de la disponibilidad del envío.
 
 El estado de cierre se registra según lo confirmado por el equipo. Los commits enlazados identifican las revisiones públicas consultadas y conservan sus fechas y autoría originales.
 
@@ -3233,7 +3244,7 @@ El estado de cierre se registra según lo confirmado por el equipo. Los commits 
 
 El Sprint Backlog 2 reúne las tareas terminadas de arquitectura, backend, Android, integración y pruebas. La numeración continúa desde el Sprint 1.
 
-| **ID** | **Historias/driver** | **Tarea realizada** | **Estimación inicial** | **Resultado del incremento** | **Estado** |
+| ID | Historias o drivers | Tarea realizada | Estimación inicial | Resultado del incremento | Estado |
 | --- | --- | --- | --- | --- | --- |
 | SB17 | ADB10–ADB16; DD11–DD16 | Definir los límites, estados y contratos de clientes, envíos y almacén. | 6 h | Contratos y diseño de la Iteración 2. | Terminado. |
 | SB18 | US53; ADB10; DD12 | Implementar el registro y la consulta de clientes por organización. | 8 h | Gestión de clientes con control de acceso. | Terminado. |
@@ -3273,13 +3284,13 @@ Durante el Sprint 2 se completaron las funciones de clientes, envíos y almacén
 | Integración | Publicación confiable y procesamiento de eventos sin efectos duplicados. |
 | Aplicación Android | Pantallas, navegación, consumo de API y manejo de errores. |
 
-La preparación quedó bajo la responsabilidad de Warehouse. Shipment recibió ese resultado y validó la disponibilidad del envío. Cada contexto conservó sus reglas y la propiedad de sus datos.
+Warehouse se encargó de la preparación de la carga. Shipment recibió ese resultado y validó la disponibilidad del envío. Cada contexto conservó sus reglas y la propiedad de sus datos.
 
 **Registro de commits**
 
 La tabla sigue el formato de la rúbrica. Las revisiones de backend y Android corresponden a la integración TP1 disponible en los repositorios; la revisión del informe registra la incorporación del Sprint 2.
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| Repository | Branch | Commit ID | Commit Message | Commit Message Body | Committed on (Date) |
 | --- | --- | --- | --- | --- | --- |
 | [tracktruck-platform](https://github.com/1ASI0657-2620-15987-G4/tracktruck-platform) | main | [e744f38](https://github.com/1ASI0657-2620-15987-G4/tracktruck-platform/commit/e744f383acb5909d78f34203f1cfbc84e65cfb9f) | Merge pull request #2 from 1ASI0657-2620-15987-G4/release/tp1 | release: promote TP1 to main | 09/10/2026 |
 | [tracktruck-mobile](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile) | main | [52cc78d](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile/commit/52cc78da51d184a6032655a85928ef81decb9348) | Merge pull request #2 from 1ASI0657-2620-15987-G4/release/tp1 | release: promote TP1 to main | 09/10/2026 |
@@ -3293,7 +3304,7 @@ Las fechas se presentan según la zona horaria de Lima.
 
 El equipo completó las pruebas del incremento y los escenarios de aceptación de US53–US57. Se revisaron las reglas del dominio, la persistencia, la integración y los flujos de Android.
 
-| **Suite** | **Alcance del Sprint** | **Estado registrado por el equipo** |
+| Suite | Alcance del Sprint | Estado registrado por el equipo |
 | --- | --- | --- |
 | Core Entities Unit Tests | Datos de clientes, cantidades, unidades y estados del envío y de la carga. | Terminado. |
 | Core Integration Tests | Persistencia, acceso autorizado, reintentos e intercambio de eventos. | Terminado. |
@@ -3374,7 +3385,7 @@ Característica: Gestionar envíos y operaciones de almacén
 
 Estos commits identifican las suites existentes en el historial de la base reutilizada. Conservan su autoría y sus fechas originales. El bloque Gherkin anterior documenta US53–US57 y no se atribuye a esos commits.
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| Repository | Branch | Commit ID | Commit Message | Commit Message Body | Committed on (Date) |
 | --- | --- | --- | --- | --- | --- |
 | [tracktruck-platform](https://github.com/1ASI0657-2620-15987-G4/tracktruck-platform) | main | [87ede54](https://github.com/1ASI0657-2620-15987-G4/tracktruck-platform/commit/87ede5456a6118b8405cb8a16e70b20fda7f7dd9) | feat: Update Unit Test | Sin cuerpo adicional. | 08/06/2026 |
 | [tracktruck-platform](https://github.com/1ASI0657-2620-15987-G4/tracktruck-platform) | main | [4e595bd](https://github.com/1ASI0657-2620-15987-G4/tracktruck-platform/commit/4e595bdf63f1b895303dde717ce4cd6479f5862e) | feat: Update Integration Tests | Sin cuerpo adicional. | 08/06/2026 |
@@ -3435,7 +3446,7 @@ Cada contexto conservó sus reglas y datos. La documentación distinguió las ca
 
 #### 5.3.2.6. Software Deployment Evidence for Sprint Review
 
-El equipo configuró el backend y Android para ejecutar el incremento, manteniendo la continuidad del entorno del Sprint 1.
+El equipo configuró el backend y la aplicación Android para ejecutar el incremento en el entorno del Sprint 1.
 
 | Componente | Trabajo completado |
 | --- | --- |
@@ -3455,7 +3466,7 @@ La configuración mantuvo separados los valores del entorno y las credenciales. 
 
 El equipo distribuyó las 16 tareas entre sus cinco integrantes. La estimación inicial fue de **156 horas**: Jean, 30; Anhelo, 34; Alexander, 34; Sebastián, 30; y Aldair, 28.
 
-| **Integrante** | **Aporte realizado** | **Tareas relacionadas** | **Revisión del trabajo** |
+| Integrante | Aporte realizado | Tareas relacionadas | Revisión del trabajo |
 | --- | --- | --- | --- |
 | Jean Franck Loa Rojas (@JeanLoa) | Gestión de clientes, pruebas de integración y configuración del entorno. **30 h estimadas.** | SB18, SB29 y SB31. | Acceso por organización, persistencia e integración. |
 | Anhelo Rodrigo Rocca Leon (@RoccaA4) | Recepción, preparación y control de cantidades de carga. **34 h estimadas.** | SB20, SB21 y SB22. | Validaciones, reintentos y operaciones simultáneas. |
@@ -3471,7 +3482,7 @@ La coordinación permitió mantener los contratos entre backend y Android y reso
 
 #### 5.3.2.8. Kanban Board
 
-El tablero **TrackTruck — Sprint 2: Clientes, envíos y almacén** representa el trabajo de SB17 a SB32. Cada tarjeta identifica tarea, responsable, estimación, historia o driver y resultado.
+El tablero **TrackTruck — Sprint 2: Clientes, envíos y almacén** representa el trabajo de SB17 a SB32. Cada tarjeta identifica la tarea, el responsable, la estimación, la historia o el driver asociado y el resultado.
 
 **Distribución al cierre**
 
@@ -3504,14 +3515,13 @@ Las dependencias principales fueron: contratos antes de la integración; recepci
 
 <div style="page-break-after: always;"></div>
 
-
 ### 5.3.3. Sprint 3
 
 **Sprint Goal**
 
-Completar el registro de entregas, la consulta de viajes finalizados y la revisión de incidencias anteriores. Integrar estas capacidades en la aplicación Android y probar la conexión con el backend desplegado.
+Completar el registro de entregas, la consulta de viajes finalizados y la revisión de incidencias anteriores. Integrar estos flujos en la aplicación Android y probar su conexión con el backend desplegado.
 
-Al cierre del Sprint 3, el equipo reportó que el aplicativo Android de TrackTruck quedó listo con los bounded contexts del incremento integrados. La aplicación se probó en el emulador Android conectada al backend desplegado, desarrollado en C# con ASP.NET Core.
+Al cierre del Sprint 3, el equipo reportó que la aplicación Android de TrackTruck quedó lista con los bounded contexts del incremento integrados. La aplicación se probó en el emulador Android conectada al backend desplegado, desarrollado en C# con ASP.NET Core.
 
 <div style="page-break-after: always;"></div>
 
@@ -3519,7 +3529,7 @@ Al cierre del Sprint 3, el equipo reportó que el aplicativo Android de TrackTru
 
 El alcance del incremento comprende las nueve historias asignadas al Sprint 3 en el Product Backlog. Las estimaciones corresponden a los Story Points registrados en la sección 3.4.
 
-| **Story ID** | **Historia** | **Bounded context** | **Story Points** |
+| Story ID | Historia | Bounded context | Story Points |
 | --- | --- | --- | ---: |
 | US74 | Confirmar entrega | Delivery Management | 5 |
 | US75 | Registrar entrega parcial o fallida | Delivery Management | 5 |
@@ -3531,7 +3541,9 @@ El alcance del incremento comprende las nueve historias asignadas al Sprint 3 en
 | US42 | Consultar historial de una ruta | Operational History | 3 |
 | US37 | Consultar incidencias anteriores | Incident Management | 3 |
 
-**Tablero de planificación** [Sprint Backlog 3 en Trello](https://trello.com/invite/b/6af774f6d2e527c0d9046230/ATTI633b804c3c027aa4f924aa72b825176c2D7A4D68/tracktruck-sprint-backlog-3)
+**Tablero de planificación**
+
+[Sprint Backlog 3 en Trello](https://trello.com/invite/b/6af774f6d2e527c0d9046230/ATTI633b804c3c027aa4f924aa72b825176c2D7A4D68/tracktruck-sprint-backlog-3)
 
 ![Captura del Sprint Backlog 3 — pendiente de adjuntar](assets/images/chapter5/sprint3-backlog.png)
 
@@ -3541,7 +3553,7 @@ El alcance del incremento comprende las nueve historias asignadas al Sprint 3 en
 
 La aplicación Android de TrackTruck, desarrollada con Kotlin y Jetpack Compose, incorpora los flujos de entrega, historial de viajes y consulta de incidencias anteriores.
 
-| **Componente** | **Alcance del incremento** | **Historias** |
+| Componente | Alcance del incremento | Historias |
 | --- | --- | --- |
 | Delivery Management | Confirmación de la entrega y registro de entregas parciales o fallidas. | US74 y US75 |
 | Operational History | Consulta y filtrado del historial, detalle de viajes finalizados y consulta por vehículo, conductor o ruta. | US21, US22 y US39–US42 |
@@ -3552,7 +3564,7 @@ La aplicación Android de TrackTruck, desarrollada con Kotlin y Jetpack Compose,
 
 Los cinco registros son ficticios. La rama, los identificadores y las fechas son datos de ejemplo que se sustituirán con el historial de Git.
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| Repository | Branch | Commit ID | Commit Message | Commit Message Body | Committed on (Date) |
 | --- | --- | --- | --- | --- | --- |
 | [tracktruck-mobile](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile) | `feature/sprint-3-mobile` | `a31c4d2` | `feat(delivery): add delivery confirmation screen` | Añade el formulario de confirmación con datos de recepción, cantidades y evidencia de entrega (US74). | 28/10/2026 |
 | [tracktruck-mobile](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile) | `feature/sprint-3-mobile` | `b7f29e1` | `feat(delivery): add partial and failed delivery reporting` | Permite registrar las cantidades y el motivo de una entrega parcial o fallida (US75). | 30/10/2026 |
@@ -3560,16 +3572,15 @@ Los cinco registros son ficticios. La rama, los identificadores y las fechas son
 | [tracktruck-mobile](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile) | `feature/sprint-3-mobile` | `d2e0b67` | `feat(history): add vehicle, driver and route filters` | Añade el filtrado del historial y las consultas por vehículo, conductor y ruta (US39–US42). | 06/11/2026 |
 | [tracktruck-mobile](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile) | `feature/sprint-3-mobile` | `e80f3ac` | `feat(incidents): add incident history screen` | Muestra las incidencias registradas en operaciones anteriores (US37). | 10/11/2026 |
 
-![Evidencia de desarrollo de la aplicación Android ](assets/images/chapter5/sprint3-emulator-driver.png)
-
+![Evidencia de desarrollo de la aplicación Android](assets/images/chapter5/sprint3-emulator-driver.png)
 
 <div style="page-break-after: always;"></div>
 
 #### 5.3.3.3. Testing Suite Evidence for Sprint Review
 
-El equipo probó la aplicación Android en el emulador con el backend desplegado. El detalle de la prueba por escenario y la ejecución de las suites automatizadas del incremento quedan por documentar.
+El equipo probó la aplicación Android en el emulador con el backend desplegado. Queda pendiente documentar los resultados de cada escenario y la ejecución de las suites automatizadas del incremento.
 
-| **Suite** | **Alcance de verificación** | **Evidencia** |
+| Suite | Alcance de verificación | Evidencia |
 | --- | --- | --- |
 | Core Entities Unit Tests | Validación de cantidades y reglas del resultado de entrega. | Ejecución y resultados por documentar. |
 | Core Integration Tests | Comunicación del resultado de entrega a Shipment Management y control de solicitudes repetidas. | Ejecución y resultados por documentar. |
@@ -3578,7 +3589,7 @@ El equipo probó la aplicación Android en el emulador con el backend desplegado
 
 **Criterios de aceptación para la revisión**
 
-| **Historia** | **Comportamiento esperado según la sección 3.2** |
+| Historia | Comportamiento esperado según la sección 3.2 |
 | --- | --- |
 | US74 | Registrar la recepción, las cantidades y la evidencia. Comunicar la confirmación a Shipment Management y conservar una sola entrega ante una solicitud repetida. |
 | US75 | Registrar el resultado parcial o fallido, las cantidades y el motivo. Comunicar la excepción a Shipment Management y rechazar cantidades superiores a la carga pendiente. |
@@ -3588,14 +3599,13 @@ El equipo probó la aplicación Android en el emulador con el backend desplegado
 | US40, US41 y US42 | Mostrar los viajes asociados al vehículo, conductor o ruta que se consulta. |
 | US37 | Mostrar las incidencias de operaciones anteriores. |
 
-
 <div style="page-break-after: always;"></div>
 
 #### 5.3.3.4. Execution Evidence for Sprint Review
 
-La revisión operativa del incremento se realizó con TrackTruck ejecutándose en el emulador Android y conectado al backend desplegado. Las capturas pendientes deben mostrar la aplicación en funcionamiento y los resultados de los flujos del Sprint.
+Durante la revisión operativa del incremento, el equipo ejecutó TrackTruck en el emulador Android con la aplicación conectada al backend desplegado. Las capturas pendientes deben mostrar la aplicación en funcionamiento y los resultados de los flujos del Sprint.
 
-| **Flujo** | **Resultado que debe mostrar la captura** |
+| Flujo | Resultado que debe mostrar la captura |
 | --- | --- |
 | Registrar una entrega o una excepción | Confirmación del registro y resultado de la entrega. |
 | Consultar viajes finalizados | Lista de viajes y detalle del viaje seleccionado. |
@@ -3606,20 +3616,18 @@ La revisión operativa del incremento se realizó con TrackTruck ejecutándose e
 
 ![Conductores](assets/images/chapter5/sprint3-emulator-driver.png)
 
-
 <div style="page-break-after: always;"></div>
 
 #### 5.3.3.5. Microservices Documentation Evidence for Sprint Review
 
 El Capítulo IV documenta los contratos de diseño relacionados con el incremento. [Interfaces de la Iteración ADD 4](#4345-instantiate-architectural-elements-allocate-responsibilities-and-define-interfaces) · [Interfaces de la Iteración ADD 5](#4355-instantiate-architectural-elements-allocate-responsibilities-and-define-interfaces)
 
-| **Servicio** | **Responsabilidad** | **Contrato de diseño documentado** |
+| Servicio | Responsabilidad | Contrato de diseño documentado |
 | --- | --- | --- |
 | DeliveryService | Registrar la confirmación o excepción de entrega y su evidencia. | `POST /deliveries`. Eventos `DeliveryConfirmed` y `DeliveryExceptionReported`. |
 | ShipmentService | Actualizar el estado del envío a partir del resultado de la entrega. | Consumo de `DeliveryConfirmed` y `DeliveryExceptionReported`. |
 | IncidentService | Consultar los registros de incidencias. | `GET /incidents`. |
 | OperationalHistoryService | Consultar los hechos registrados de una operación. | `GET /history/operations/{id}`. |
-
 
 <div style="page-break-after: always;"></div>
 
@@ -3627,7 +3635,7 @@ El Capítulo IV documenta los contratos de diseño relacionados con el increment
 
 El backend de TrackTruck quedó desplegado y se conectó con la aplicación Android durante la prueba en el emulador.
 
-| **Componente** | **Estado del incremento** | **Referencia** |
+| Componente | Estado del incremento | Referencia |
 | --- | --- | --- |
 | Backend C# y ASP.NET Core | Desplegado. | [URL del backend](https://backend-production-8735.up.railway.app/swagger-ui/index.html) y revisión desplegada. |
 | Aplicación Android | Ejecutada en emulador y conectada a la API del backend desplegado. | Versión de la compilación y configuración del emulador utilizado. |
@@ -3635,16 +3643,15 @@ El backend de TrackTruck quedó desplegado y se conectó con la aplicación Andr
 
 ![Software Deployment Configuration](assets/images/chapter5/software-deployment-configuration.png)
 
-
 <div style="page-break-after: always;"></div>
 
 #### 5.3.3.7. Team Collaboration Insights During Sprint
 
 Durante el Sprint 3, la mayoría del equipo contribuyó al informe y algunos integrantes también trabajaron en el backend o en la aplicación Android. La integración se revisó ejecutando la app en el emulador con el backend desplegado.
 
-La distribución de aportes es propuesta y los commits son ficticios. Sustitúyelos por los aportes y las referencias reales antes de entregar el informe.
+La tabla presenta una distribución propuesta de los aportes. Los commits son ficticios. Antes de la entrega del informe, queda pendiente confirmar los aportes y sustituir los ejemplos por referencias reales.
 
-| **Integrante** | **Aporte en el Sprint 3** | **Commit de ejemplo** |
+| Integrante | Aporte en el Sprint 3 | Commit de ejemplo |
 | --- | --- | --- |
 | Jean Franck Loa Rojas | Apoyo en el backend y actualización del informe. | `a13c7e2` — `feat(delivery): update delivery handling` |
 | Anhelo Rodrigo Rocca Leon | Apoyo en el backend y documentación de servicios. | `b28d4f1` — `docs(api): document delivery endpoints` |
@@ -3658,16 +3665,18 @@ La distribución de aportes es propuesta y los commits son ficticios. Sustitúye
 
 #### 5.3.3.8. Kanban Board
 
-El tablero del Sprint 3 reúne las historias del incremento y las tareas de backend, Android, pruebas y despliegue. La captura pendiente debe mostrar el estado de las tarjetas al cierre del Sprint.
+El tablero del Sprint 3 reúne las historias del incremento y las tareas de backend, Android, pruebas y despliegue. Queda pendiente adjuntar una captura que muestre el estado de las tarjetas al cierre del sprint.
 
-| **Columna** | **Criterio de uso** |
+| Columna | Criterio de uso |
 | --- | --- |
 | Por hacer | Tarea incorporada al Sprint y pendiente de iniciar. |
 | En proceso | Tarea en desarrollo o integración. |
 | En revisión | Tarea lista para revisión o validación. |
 | Terminado | Tarea revisada que cumple la Definition of Done. |
 
-**Tablero Kanban** [TrackTruck — Sprint 3 Kanban en Trello](https://trello.com/invite/b/6af77a15d7afe9617c7d9d3d/ATTI569564f56b022772d4b40124857dabb8CA839305/tracktruck-sprint-3-kanban)
+**Tablero Kanban**
+
+[TrackTruck — Sprint 3 Kanban en Trello](https://trello.com/invite/b/6af77a15d7afe9617c7d9d3d/ATTI569564f56b022772d4b40124857dabb8CA839305/tracktruck-sprint-3-kanban)
 
 ![Tablero Kanban del Sprint 3](assets/images/chapter5/sprint3-kanban.png)
 
