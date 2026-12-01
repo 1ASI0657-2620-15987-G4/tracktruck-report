@@ -3023,7 +3023,7 @@ Planificar e iniciar viajes desde Android con acceso autenticado, consultar su u
 
 #### 5.3.1.1. Sprint Backlog 1
 
-[!Vista final del Sprint Backlog 1](assets/images/chapter5/sprint1-backlog-kanban-2.png)
+![Vista final del Sprint Backlog 1](assets/images/chapter5/sprint1-backlog-kanban-2.png)
 
 **Link del Trello:** [TrackTruck - Sprint Backlog 1](https://trello.com/invite/b/6ae0a29f22ab3c2547e7db57/ATTI24f79af3e643afcc3b63eb4777bda328D4CF5C11/tracktruck-sprint-backlog-1)
 
@@ -3155,7 +3155,7 @@ Registrar clientes y envíos, recibir la carga en almacén y prepararla para el 
 #### 5.3.2.1. Sprint Backlog 2
 
 
-[!Vista final del Sprint Backlog 2](assets/images/chapter5/sprint1-backlog-kanban-2.png)
+![Vista final del Sprint Backlog 2](assets/images/chapter5/sprint2-backlog.png)
 
 **Link del Trello:** [TrackTruck - Sprint Backlog 2](https://trello.com/invite/b/6b0f3d1337023a87a8e9f4c1/ATTI4eaffb2dc96c5998dff80986dcadd92c9828345C/tracktruck-sprint-backlog-2)
 
@@ -3296,9 +3296,9 @@ Registrar entregas y consultar el historial de viajes e incidencias desde la apl
 
 #### 5.3.3.1. Sprint Backlog 3
 
-[!Vista final del Sprint Backlog 3](assets/images/chapter5/sprint3-backlog.png)
+![Vista final del Sprint Backlog 3](assets/images/chapter5/sprint3-backlog.png)
 
-**Link del Trello:** [TrackTruck - Sprint Backlog 2](https://trello.com/invite/b/6af774f6d2e527c0d9046230/ATTI633b804c3c027aa4f924aa72b825176c2D7A4D68/tracktruck-sprint-backlog-3)
+**Link del Trello:** [TrackTruck - Sprint Backlog 3](https://trello.com/invite/b/6af774f6d2e527c0d9046230/ATTI633b804c3c027aa4f924aa72b825176c2D7A4D68/tracktruck-sprint-backlog-3)
 
 <div style="page-break-after: always;"></div>
 
