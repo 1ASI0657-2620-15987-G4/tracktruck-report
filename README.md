@@ -3445,105 +3445,125 @@ El tablero de Trello reúne las tareas de entregas, historial e incidencias y pe
 
 **Sprint Goal**
 
-Poner la aplicación Android al alcance de las personas invitadas a probarla y presentar el producto mediante su landing page. Al cierre del sprint, el equipo reporta una versión Android funcional distribuida por Firebase App Distribution, un backend desplegado en Render y una base de datos en TiDB Cloud. La landing pública se identifica como TrackTruck. El servicio de Render indicado para la revisión se presenta en Swagger como **Trakto API 1.0** y lleva la descripción «Trakto Route backend API». Su relación con el backend C# documentado en los sprints anteriores queda por confirmar.
+Distribuir la aplicación Android por invitación y revisar los flujos de facturación, pagos e historial de operaciones.
 
 <div style="page-break-after: always;"></div>
 
 #### 5.3.4.1. Sprint Backlog 4
 
-El [Product Backlog](#34-product-backlog) asigna cuatro historias a este sprint. Suman **29 story points planificados**. La distribución de la aplicación constituye un resultado de la entrega. La aceptación de cada historia requiere comprobar su flujo en la versión distribuida.
+![Vista final del Sprint Backlog 4](assets/images/chapter5/sprint4-backlog.png)
 
-| Story ID | Historia | Bounded context | Prioridad | Story points | Estado en la revisión |
-| --- | --- | --- | --- | ---: | --- |
-| US76 | Cotizar servicio logístico | Billing & Payments | Media | 5 | Aceptación pendiente de evidencia |
-| US77 | Emitir comprobante del servicio | Billing & Payments | Media | 8 | Aceptación pendiente de evidencia |
-| US78 | Registrar pago del servicio | Billing & Payments | Media | 8 | Aceptación pendiente de evidencia |
-| US79 | Consultar historial consolidado | Operational History | Alta | 8 | Aceptación pendiente de evidencia |
+**Link del Trello:** pendiente de agregar.
 
 <div style="page-break-after: always;"></div>
 
 #### 5.3.4.2. Development Evidence for Sprint Review
 
-La siguiente tabla identifica los componentes de la entrega y la evidencia disponible para cada uno.
+**Contextos trabajados**
 
-| Componente | Resultado reportado por el equipo | Referencia del incremento |
+El Product Backlog asigna cuatro historias a este sprint, con una estimación total de 29 story points. La aceptación de estas historias en la versión distribuida queda pendiente de evidencia.
+
+| **Bounded context** | **Trabajo previsto en el sprint** | **Historias relacionadas** |
 | --- | --- | --- |
-| Aplicación Android | Versión móvil funcional preparada para su instalación por personas invitadas. | Versión identificada en Firebase App Distribution como `68ibg1pfespqo`. |
-| Backend | API desplegada en Render. | Swagger UI muestra la definición OpenAPI 3.1 de Trakto API 1.0. |
-| Base de datos | Base de datos del proyecto alojada en TiDB Cloud. | Consola de administración de la organización. |
-| Landing page | Sitio público de TrackTruck con secciones de servicios, equipo y contacto. | [Código fuente de la landing page](https://github.com/1ASI0657-2620-15987-G4/tracktruck-website). |
+| Billing & Payments | Cotizar el servicio logístico, emitir la boleta o factura y registrar el pago. | US76, US77 y US78 |
+| Operational History | Consultar en un mismo historial los eventos del envío, el viaje, la entrega y el cobro. | US79 |
+
+**Registro de commits**
+
+El informe identifica los repositorios de Android y de la landing page. Queda pendiente incorporar las revisiones de Git que correspondan a esta entrega.
+
+| **Repository** | **Branch** | **Commit ID** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| --- | --- | --- | --- | --- | --- |
+| [tracktruck-mobile](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile) | — | Pendiente | — | — | — |
+| [tracktruck-website](https://github.com/1ASI0657-2620-15987-G4/tracktruck-website) | — | Pendiente | — | — | — |
 
 <div style="page-break-after: always;"></div>
 
 #### 5.3.4.3. Testing Suite Evidence for Sprint Review
 
-Los siguientes criterios proceden de las [User Stories](#32-user-stories). La ejecución y sus resultados quedan pendientes de documentar para esta versión.
+Escenarios de aceptación previstos para US76–US79. Los resultados de ejecución quedan pendientes de registrar.
 
-| Historia | Comportamiento que debe comprobarse |
-| --- | --- |
-| US76 | Guardar una cotización con importe, moneda, cliente y envío. Rechazar un importe negativo o la ausencia de moneda. |
-| US77 | Registrar el estado y la referencia del comprobante. Tras una respuesta incierta del proveedor, reintentar la solicitud sin emitir un segundo comprobante. |
-| US78 | Aplicar una confirmación autorizada una sola vez, incluso si llega repetida. Rechazar una confirmación con firma inválida. |
-| US79 | Consultar los eventos de una operación con su origen y fecha de actualización. Un evento recibido dos veces debe aparecer una sola vez en el historial. |
+```gherkin
+# language: es
+Característica: Gestionar el cobro de un servicio y consultar su historial
+
+  @US76
+  Escenario: Cotizar un envío
+    Dado que el cliente y el envío están registrados
+    Cuando el responsable guarda una cotización de 350 soles con las condiciones del servicio
+    Entonces la cotización conserva el importe y la moneda
+    Y queda asociada al cliente y al envío
+
+  @US77
+  Escenario: Recuperar una factura después de un tiempo de espera
+    Dado que el proveedor emitió una factura pero su respuesta no llegó a la aplicación
+    Cuando se consulta el estado de la solicitud con la misma clave de emisión
+    Entonces se registra la referencia de la factura emitida
+    Y se conserva un solo comprobante para esa solicitud
+
+  @US78
+  Escenario: Recibir dos veces la confirmación de un pago
+    Dado que existe un cargo pendiente de 350 soles
+    Cuando el proveedor envía dos confirmaciones autorizadas con la misma referencia
+    Entonces el cargo queda pagado
+    Y se registra un único pago de 350 soles
+
+  @US79
+  Escenario: Consultar el historial de una operación
+    Dado que una operación tiene eventos de viaje, entrega y pago
+    Y el evento de entrega se recibió dos veces con el mismo identificador
+    Cuando el responsable autorizado consulta el historial de la operación
+    Entonces ve cada evento una sola vez con su origen y fecha
+    Y puede consultar la fecha de actualización del historial
+```
 
 <div style="page-break-after: always;"></div>
 
 #### 5.3.4.4. Execution Evidence for Sprint Review
 
-El equipo reporta que la aplicación Android funciona. Para reproducir su instalación, una persona invitada puede seguir estos pasos.
+La persona invitada descarga la versión de prueba desde Firebase App Distribution, la instala en su dispositivo Android y abre TrackTruck.
 
-1. Abrir la invitación de Firebase App Distribution con la cuenta invitada.
-2. Acceder a la [versión Android del Sprint 4](https://appdistribution.firebase.google.com/testerapps/1:648163988971:android:99f9f17a07a3c1712a75ae/releases/68ibg1pfespqo?utm_source=firebase-console) desde el dispositivo Android.
-3. Descargar la versión, instalarla y abrir la aplicación.
-
-Para documentar un flujo concreto, queda pendiente registrar la pantalla inicial, la acción realizada y el resultado que muestra la app en esa versión.
+![Aplicación Android abierta tras instalar la versión del Sprint 4](assets/images/chapter5/sprint4-execution-evidence.png)
 
 <div style="page-break-after: always;"></div>
 
 #### 5.3.4.5. Microservices Documentation Evidence for Sprint Review
 
-La documentación publicada en Render identifica la versión **Trakto API 1.0**. Para ilustrar el alcance del contrato, la tabla recoge operaciones que se muestran en [Swagger UI](https://trakto-backend.onrender.com/swagger-ui/index.html#/).
+La iteración ADD 5 define los siguientes contratos de diseño para facturación, pagos e historial. Su implementación en la versión distribuida queda por verificar.
 
-| Área | Operación documentada | Descripción |
+| **Servicio** | **Responsabilidad** | **Contrato de diseño documentado** |
 | --- | --- | --- |
-| Flota | `GET /api/v1/vehicles` | Listar vehículos. |
-| Conductores | `GET /api/v1/drivers` | Listar conductores. |
-| Viajes | `GET /api/v1/trips` | Listar viajes. |
-| Seguimiento | `GET /api/v1/trackings/trips/{tripId}/last-position` | Consultar la última posición GPS de un viaje. |
-
-Para US76–US79, el capítulo IV define las siguientes responsabilidades.
-
-| Componente del diseño | Historias | Responsabilidad prevista |
-| --- | --- | --- |
-| BillingService | US76, US77 y US78 | Gestionar cotizaciones, comprobantes y pagos del servicio logístico. |
-| OperationalHistoryService | US79 | Reunir los eventos relacionados y permitir su consulta por operación. |
-
-La especificación consultada no muestra operaciones de cotización, emisión de comprobantes, registro de pagos ni consulta del historial consolidado definido por US79. [Interfaces de la iteración ADD 5](#4355-instantiate-architectural-elements-allocate-responsibilities-and-define-interfaces)
+| BillingService | Registrar cotizaciones, comprobantes y pagos asociados al servicio logístico. | Operaciones de cotización, emisión y registro de pago. Eventos `InvoiceGenerated` y `PaymentCompleted`. |
+| OperationalHistoryService | Reunir los eventos de cada operación y evitar que un evento repetido aparezca dos veces. | Consulta mediante `GET /history/operations/{id}`. |
 
 <div style="page-break-after: always;"></div>
 
 #### 5.3.4.6. Software Deployment Evidence for Sprint Review
 
-| Recurso | Plataforma | Acceso para la revisión |
-| --- | --- | --- |
-| Backend desplegado | Render | [Abrir la documentación de la API en Swagger UI](https://trakto-backend.onrender.com/swagger-ui/index.html#/). |
-| Base de datos | TiDB Cloud | [Abrir la consola de la organización](https://tidbcloud.com/tidbs?orgId=1372813089209396544) con una cuenta autorizada. |
-| Distribución Android | Firebase App Distribution | [Abrir la versión distribuida](https://appdistribution.firebase.google.com/testerapps/1:648163988971:android:99f9f17a07a3c1712a75ae/releases/68ibg1pfespqo?utm_source=firebase-console) con la cuenta invitada. |
-| Landing page | GitHub Pages | [Abrir la landing pública de TrackTruck](https://1asi0657-2620-15987-g4.github.io/tracktruck-website/). |
+El equipo distribuyó la aplicación Android por invitación mediante Firebase App Distribution.
+
+[Link del apk](https://appdistribution.firebase.google.com/testerapps/1:648163988971:android:99f9f17a07a3c1712a75ae/releases/68ibg1pfespqo?utm_source=firebase-console)
+
+![Versión Android del Sprint 4 disponible para los probadores invitados](assets/images/chapter5/sprint4-deployment-evidence.png)
 
 <div style="page-break-after: always;"></div>
 
 #### 5.3.4.7. Team Collaboration Insights During Sprint
 
-El resultado reportado por el equipo comprende el entorno de backend y base de datos, la distribución de Android y la landing page. La atribución individual queda pendiente de vincular con los commits, pull requests o tarjetas de esta iteración.
+La entrega del equipo reúne la versión Android para probadores, el entorno del backend y la publicación de la landing page. Queda pendiente asociar cada aporte con su tarjeta o revisión de código.
+
+![Registro de colaboración del equipo en el Sprint 4](assets/images/chapter5/sprint4-team-collaboration.png)
 
 <div style="page-break-after: always;"></div>
 
 #### 5.3.4.8. Kanban Board
 
-El informe incluye el [Product Backlog en Trello](#product-backlog-en-trello) como referencia de planificación. El enlace o la captura del tablero específico del Sprint 4 queda pendiente. El estado de aceptación de US76–US79 se registra en el [Sprint Backlog 4](#5341-sprint-backlog-4).
+Las columnas previstas para el seguimiento de US76–US79 y de la entrega Android son **To Do**, **In Progress**, **In Review** y **Done**. La captura de cierre queda pendiente para confirmar el estado final de cada tarjeta.
+
+![Tablero Kanban del Sprint 4 en Trello](assets/images/chapter5/sprint4-kanban.png)
 
 <div style="page-break-after: always;"></div>
+
 
 # Conclusiones
 
