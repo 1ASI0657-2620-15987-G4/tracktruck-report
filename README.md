@@ -3023,9 +3023,9 @@ Planificar e iniciar viajes desde Android con acceso autenticado, consultar su u
 
 #### 5.3.1.1. Sprint Backlog 1
 
-[![Vista inicial del Sprint Backlog 1](assets/images/chapter5/sprint1-backlog-kanban.png)](https://trello.com/invite/b/6ae0a29f22ab3c2547e7db57/ATTI24f79af3e643afcc3b63eb4777bda328D4CF5C11/tracktruck-sprint-backlog-1)
+[!Vista final del Sprint Backlog 1](assets/images/chapter5/sprint1-backlog-kanban-2.png)
 
-[![Vista final del Sprint Backlog 1](assets/images/chapter5/sprint1-backlog-kanban-2.png)](https://trello.com/invite/b/6ae0a29f22ab3c2547e7db57/ATTI24f79af3e643afcc3b63eb4777bda328D4CF5C11/tracktruck-sprint-backlog-1)
+**Link del Trello:** [TrackTruck - Sprint Backlog 1](https://trello.com/invite/b/6ae0a29f22ab3c2547e7db57/ATTI24f79af3e643afcc3b63eb4777bda328D4CF5C11/tracktruck-sprint-backlog-1)
 
 <div style="page-break-after: always;"></div>
 
@@ -3098,6 +3098,8 @@ Característica: Gestionar un viaje desde Android
 
 #### 5.3.1.4. Execution Evidence for Sprint Review
 
+Desde Android, el conductor inicia el viaje asignado y puede registrar una incidencia durante el recorrido.
+
 ![Evidencia de ejecución del Sprint 1](assets/images/chapter5/sprint1-execution-evidence.png)
 
 <div style="page-break-after: always;"></div>
@@ -3121,7 +3123,6 @@ El diseño del primer sprint distribuye el acceso, la flota y el seguimiento del
 
 El equipo preparó el backend para su ejecución con Docker y configuró el acceso a MySQL. La captura corresponde al servicio de base de datos de ese incremento.
 
-[Documentación del backend en Swagger UI](https://trakto-backend.onrender.com/swagger-ui/index.html)
 
 ![Evidencia del servicio MySQL y su estado](https://github.com/1ASI0657-2620-15987-G4/tracktruck-report/raw/feature/dazai/assets/images/chapter5/sprint1-deployment-evidence.png)
 
@@ -3153,7 +3154,10 @@ Registrar clientes y envíos, recibir la carga en almacén y prepararla para el 
 
 #### 5.3.2.1. Sprint Backlog 2
 
-![Captura del Sprint Backlog 2 en Trello, pendiente de adjuntar](assets/images/chapter5/sprint2-backlog.png)
+
+[!Vista final del Sprint Backlog 2](assets/images/chapter5/sprint1-backlog-kanban-2.png)
+
+**Link del Trello:** [TrackTruck - Sprint Backlog 2](https://trello.com/invite/b/6b0f3d1337023a87a8e9f4c1/ATTI4eaffb2dc96c5998dff80986dcadd92c9828345C/tracktruck-sprint-backlog-2)
 
 <div style="page-break-after: always;"></div>
 
@@ -3236,6 +3240,8 @@ Característica: Gestionar envíos y operaciones de almacén
 
 #### 5.3.2.4. Execution Evidence for Sprint Review
 
+El personal de almacén registra en Android la carga recibida y confirma su preparación para el despacho.
+
 ![Recepción y preparación de carga en Android del Sprint 2](assets/images/chapter5/sprint2-execution-evidence.png)
 
 <div style="page-break-after: always;"></div>
@@ -3290,7 +3296,9 @@ Registrar entregas y consultar el historial de viajes e incidencias desde la apl
 
 #### 5.3.3.1. Sprint Backlog 3
 
-[![Captura del Sprint Backlog 3 — pendiente de adjuntar](assets/images/chapter5/sprint3-backlog.png)](https://trello.com/invite/b/6af774f6d2e527c0d9046230/ATTI633b804c3c027aa4f924aa72b825176c2D7A4D68/tracktruck-sprint-backlog-3)
+[!Vista final del Sprint Backlog 3](assets/images/chapter5/sprint3-backlog.png)
+
+**Link del Trello:** [TrackTruck - Sprint Backlog 2](https://trello.com/invite/b/6af774f6d2e527c0d9046230/ATTI633b804c3c027aa4f924aa72b825176c2D7A4D68/tracktruck-sprint-backlog-3)
 
 <div style="page-break-after: always;"></div>
 
@@ -3387,6 +3395,8 @@ Característica: Registrar entregas y consultar operaciones anteriores
 <div style="page-break-after: always;"></div>
 
 #### 5.3.3.4. Execution Evidence for Sprint Review
+
+Desde el emulador Android, el responsable de la entrega registra las cantidades recibidas y el resultado de la entrega.
 
 ![Registro de entrega en el emulador](assets/images/chapter5/sprint3-emulator-delivery.png)
 
