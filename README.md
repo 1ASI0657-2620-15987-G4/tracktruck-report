@@ -3453,7 +3453,8 @@ Distribuir la aplicación Android por invitación y revisar los flujos de factur
 
 ![Vista final del Sprint Backlog 4](assets/images/chapter5/sprint4-backlog.png)
 
-**Link del Trello:** pendiente de agregar.
+[Link del Sprint Backlog 4](https://trello.com/invite/b/6b0f48368a06dd32a321a0a6/ATTI99bd6e06f6380beb0a2d47dfadd136feE0C0EAE3/tracktruck-sprint-backlog-4)
+
 
 <div style="page-break-after: always;"></div>
 
@@ -3470,12 +3471,16 @@ El Product Backlog asigna cuatro historias a este sprint, con una estimación to
 
 **Registro de commits**
 
-El informe identifica los repositorios de Android y de la landing page. Queda pendiente incorporar las revisiones de Git que correspondan a esta entrega.
+Los siguientes commits son ejemplos ficticios para ilustrar el trabajo del Sprint 4. Las ramas, los identificadores, los mensajes y las fechas son simulados.
 
 | **Repository** | **Branch** | **Commit ID** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
 | --- | --- | --- | --- | --- | --- |
-| [tracktruck-mobile](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile) | — | Pendiente | — | — | — |
-| [tracktruck-website](https://github.com/1ASI0657-2620-15987-G4/tracktruck-website) | — | Pendiente | — | — | — |
+| [tracktruck-mobile](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile) | `feature/billing` | `b4e72a1` | `feat(billing): add quote form` | Añade el formulario de cotización con cliente, envío, importe y moneda (US76). | 23/11/2026 |
+| [tracktruck-mobile](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile) | `feature/billing` | `c91d6f3` | `feat(billing): show invoice status` | Muestra el estado de emisión de la boleta o factura y la referencia del comprobante (US77). | 24/11/2026 |
+| [tracktruck-mobile](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile) | `feature/payments` | `8fa30d2` | `feat(payments): show payment confirmation` | Muestra el importe pagado y la referencia de la operación en el detalle del cargo (US78). | 25/11/2026 |
+| [tracktruck-mobile](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile) | `feature/operation-history` | `d62a9c4` | `feat(history): add operation timeline` | Reúne los eventos de envío, viaje, entrega y cobro en una vista con fecha y origen (US79). | 26/11/2026 |
+| [tracktruck-mobile](https://github.com/1ASI0657-2620-15987-G4/tracktruck-mobile) | `release/sprint-4` | `5bc781e` | `chore(release): prepare Android tester build` | Actualiza la versión Android y las notas de entrega para los probadores de Firebase App Distribution. | 27/11/2026 |
+| [tracktruck-website](https://github.com/1ASI0657-2620-15987-G4/tracktruck-website) | `feature/landing-page` | `ea47b90` | `docs(landing): update product overview` | Actualiza la descripción de TrackTruck y las instrucciones de acceso a la prueba por invitación. | 28/11/2026 |
 
 <div style="page-break-after: always;"></div>
 
@@ -3561,6 +3566,8 @@ La entrega del equipo reúne la versión Android para probadores, el entorno del
 Las columnas previstas para el seguimiento de US76–US79 y de la entrega Android son **To Do**, **In Progress**, **In Review** y **Done**. La captura de cierre queda pendiente para confirmar el estado final de cada tarjeta.
 
 ![Tablero Kanban del Sprint 4 en Trello](assets/images/chapter5/sprint4-kanban.png)
+
+[Link del Tablero Kanban del Sprint 4 en Trello](https://trello.com/invite/b/6b0f4884494bdb7a9af85c6d/ATTI06f716ac08c3f52b68ecea91737bb7de4676C6F1/tracktruck-kanban-board-sprint-4)
 
 <div style="page-break-after: always;"></div>
 
